@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <meta content="#050505" name="theme-color"/>
+        <title>Lionel Messi | eMagazine</title>
+        <link href="https://fonts.googleapis.com" rel="preconnect"/>
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&amp;family=Barlow:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+        <link href="style.css" rel="stylesheet"/>
+        <script defer="" src="script.js"></script>
+        <link as="image" href="assets/cover.webp" rel="preload"/>
+        <meta content="Hành trình huyền thoại trong màu áo La Albiceleste — eMagazine tương tác." name="description"/>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="header-left">
+                <button aria-label="Quay lại" id="back-button" title="Quay lại" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 32 32"><path d="M27 16H5m0 0 10-10M5 16l10 10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"></path></svg></button>
+                <span id="current-chapter">Mở đầu</span>
+            </div>
+            <a aria-label="eMagazine — Về đầu trang" class="brand" href="#cover"><span>e</span>Magazine</a>
+            <div class="header-actions">
+                <button aria-pressed="false" id="motion-toggle" title="Bật hoặc tắt chuyển động" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2ZM20 14l.9 2.1L23 17l-2.1.9L20 20l-.9-2.1L17 17l2.1-.9L20 14Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"></path></svg><span class="header-label">Hiệu ứng</span><i aria-hidden="true" class="motion-dot"></i></button>
+                <button aria-controls="chapters" aria-expanded="false" aria-label="Mục lục" id="menu-toggle" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg><span class="header-label">Mục lục</span></button>
+            </div>
+            <div aria-label="Tiến trình đọc" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" id="progress" role="progressbar"></div>
+        </header>
+        <nav aria-label="Mục lục" hidden="" id="chapters">
+            <a href="#cover">Mở đầu</a>
+            <a href="#intro">Giấc mơ</a>
+            <a href="#timeline">Dòng thời gian</a>
+            <a href="#ch1">I · Khởi đầu</a>
+            <a href="#ch2">II · Sức nặng của kỳ vọng</a>
+            <a href="#ch3">III · Giới hạn của niềm tin</a>
+            <a href="#ch4">IV · Vẫn giữ niềm tin</a>
+            <a href="#ch5">V · Bước ngoặt lịch sử</a>
+            <a href="#team">Sự trưởng thành của một tập thể</a>
+            <a href="#ch6">VI · Chạm đến đỉnh cao</a>
+            <a href="#ch7">VII · Di sản được củng cố</a>
+            <a href="#ch8">VIII · Chương cuối</a>
+            <a href="#tango">The Last Tango</a>
+            <a href="#legacy">Di sản số 10</a>
+            <a href="#closing">Lời kết</a>
+        </nav>
+        <main>
+            <section class="chapter" data-label="Mở đầu" id="cover">
+                <div class="cover" style="--bg:url(assets/cover.webp)">
+                    <h1 class="sr-only">Lionel Messi — Hành trình huyền thoại trong màu áo La Albiceleste</h1>
+                    <a class="start" href="#intro">Bắt đầu hành trình <span>↓</span></a>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="Giấc mơ" id="intro">
+                <div class="intro textured" style="--bg:url(assets/stadium.webp)">
+                    <h2 class="reveal">Có những giấc mơ<br/><em>Không bao giờ</em> từ bỏ</h2>
+                    <div class="intro-grid">
+                        <figure class="reveal"><img alt="Những ngày đầu" class="frame zoomable" decoding="async" height="920" loading="lazy" src="assets/young.webp" width="736"/></figure>
+                        <figure class="reveal"><img alt="World Cup 2014" class="frame zoomable" decoding="async" height="800" loading="lazy" src="assets/cup-2014.webp" width="1200"/></figure>
+                        <figure class="reveal"><img alt="World Cup 2022" class="frame zoomable" decoding="async" height="920" loading="lazy" src="assets/kiss-worldcup.webp" width="736"/></figure>
+                        <figure class="reveal"><img alt="Những lần lỡ hẹn" class="frame zoomable" decoding="async" height="783" loading="lazy" src="assets/silver-2014.webp" width="736"/></figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="Dòng thời gian" id="timeline">
+                <div class="timeline-scroll">
+                    <div class="timeline" style="--bg:url(assets/timeline.webp)">
+                        <svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 100 100">
+                            <polyline pathlength="1" points="5,56 16,53 30,68 44,79 57,43 71,30 84,33 96,45"></polyline>
+                        </svg>
+                        <a aria-label="Năm 2005, đến chương tương ứng" class="year y0" href="#ch1" style="left:5%;top:56%">2005</a>
+                        <a aria-label="Năm 2010, đến chương tương ứng" class="year y1" href="#ch1" style="left:16%;top:53%">2010</a>
+                        <a aria-label="Năm 2014, đến chương tương ứng" class="year y2" href="#ch2" style="left:30%;top:68%">2014</a>
+                        <a aria-label="Năm 2016, đến chương tương ứng" class="year y3" href="#ch3" style="left:44%;top:79%">2016</a>
+                        <a aria-label="Năm 2021, đến chương tương ứng" class="year y4" href="#ch5" style="left:57%;top:43%">2021</a>
+                        <a aria-label="Năm 2022, đến chương tương ứng" class="year y5" href="#ch6" style="left:71%;top:30%">2022</a>
+                        <a aria-label="Năm 2024, đến chương tương ứng" class="year y6" href="#ch7" style="left:84%;top:33%">2024</a>
+                        <a aria-label="Năm 2026, đến chương tương ứng" class="year y7" href="#ch8" style="left:96%;top:45%">2026</a>
+                        <h2 class="timeline-fail reveal"><b>Thất bại</b> chỉ là thử thách</h2>
+                        <p class="timeline-win reveal"><b>Vinh quang</b> luôn đi cùng nỗ lực</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="I · Khởi đầu" id="ch1">
+                <div class="debut" style="--bg:url(assets/debut-bg.webp)">
+                    <header class="reveal poster-type">
+                        <h2 aria-label="CHAPTER I - KHỞI ĐẦU"><span aria-hidden="true" class="poster-line">CHAPTER I -</span> <span aria-hidden="true" class="poster-line">KHỞI ĐẦU</span></h2>
+                        <small>2005 – 2010</small>
+                    </header>
+                    <div class="debut-grid">
+                        <div class="reveal editorial-reveal">
+                            <img alt="‘Thần đồng’ Leo Messi được gọi vào tuyển Argentina" class="news" decoding="async" height="259" loading="lazy" src="assets/news.webp" width="1153"/>
+                            <div class="debut-copy">
+                                <p>Năm 2005, <b>Lionel Messi</b> trở lại Argentina với tư cách một trong những tài năng trẻ được chú ý nhất thế giới sau màn trình diễn nổi bật tại U20 World Cup.</p>
+                                <p>Anh ghi 6 bàn, giành Quả bóng vàng và Chiếc giày vàng, đồng thời đưa Argentina lên ngôi vô địch.</p>
+                                <p>Cánh cửa đội tuyển quốc gia mở ra.</p>
+                            </div>
+                        </div>
+                        <img alt="Trận đấu trước Hungary" class="frame reveal zoomable" decoding="async" height="753" loading="lazy" src="assets/hungary.webp" width="1200"/>
+                    </div>
+                </div>
+                <div class="three dark textured">
+                    <article class="photo-card reveal editorial-reveal">
+                        <img alt="Ngày 17 tháng 8 năm 2005, Messi có trận ra mắt Argentina trước Hungary. Màn xuất hiện đầu tiên chỉ kéo dài vài phút trước khi anh nhận thẻ đỏ." class="zoomable frame" decoding="async" height="480" loading="lazy" src="assets/red-card.webp" width="640"/>
+                        <p>Ngày 17 tháng 8 năm 2005, Messi có trận ra mắt Argentina trước Hungary. Màn xuất hiện đầu tiên chỉ kéo dài vài phút trước khi anh nhận thẻ đỏ.</p>
+                    </article>
+                    <article class="photo-card reveal editorial-reveal">
+                        <img alt="World Cup 2006 là kỳ World Cup đầu tiên của Messi. Ở tuổi 18, anh ghi bàn và trở thành cầu thủ trẻ nhất Argentina lập công tại giải đấu." class="zoomable frame" decoding="async" height="534" loading="lazy" src="assets/wc2006.webp" width="800"/>
+                        <p>World Cup 2006 là kỳ World Cup đầu tiên của Messi. Ở tuổi 18, anh ghi bàn và trở thành cầu thủ trẻ nhất Argentina lập công tại giải đấu.</p>
+                    </article>
+                    <article class="photo-card reveal editorial-reveal">
+                        <img alt="Năm 2008, Messi cùng Argentina giành huy chương vàng Olympic. Tài năng đã được khẳng định." class="zoomable frame" decoding="async" height="1080" loading="lazy" src="assets/olympic.webp" width="1920"/>
+                        <p>Năm 2008, Messi cùng Argentina giành huy chương vàng Olympic. Tài năng đã được khẳng định.</p>
+                    </article>
+                </div>
+                <aside class="quote">
+                    <p class="reveal">“Liệu chàng trai trẻ ấy có thể mang lại những danh hiệu lớn cho La Albiceleste trong tương lai?”</p>
+                </aside>
+            </section>
+
+            <section class="chapter" data-label="II · Sức nặng của kỳ vọng" id="ch2">
+                <header class="chapter-hero expectation" style="--bg:url(assets/expectation.webp)">
+                    <div class="chapter-tag reveal poster-tag poster-type">
+                        <span>CHAPTER II</span>
+                        <small>2011 – 2014</small>
+                    </div>
+                    <h2 aria-label="Sức nặng của kỳ vọng" class="reveal"><span>SỨC</span><span>NẶNG</span><span>CỦA</span><span>KỲ VỌNG</span></h2>
+                </header>
+                <div class="content brush textured">
+                    <div class="two">
+                        <article class="feature reveal editorial-reveal">
+                            <div class="paper">
+                                <h3>Hai lần lỡ hẹn với vinh quang</h3>
+                                <p>Sau thất bại tại World Cup 2010, Messi tiếp tục đối mặt với nỗi thất vọng ở Copa América 2011 trên sân nhà. Argentina một lần nữa dừng bước trước ngưỡng cửa bán kết.</p>
+                            </div>
+                            <figure>
+                                <img alt="Hai lần lỡ hẹn với vinh quang" class="zoomable" decoding="async" height="1517" loading="lazy" src="assets/uruguay.webp" width="1920"/>
+                                <figcaption>Argentina dừng bước ở tứ kết sau thất bại trước Uruguay.</figcaption>
+                            </figure>
+                        </article>
+                        <article class="feature reveal editorial-reveal">
+                            <div class="paper">
+                                <h3>GÁNH NẶNG SỐ 10</h3>
+                                <p>Messi dần trở thành thủ lĩnh của Argentina, mang trên vai kỳ vọng đưa đội tuyển trở lại đỉnh cao. Chiếc áo số 10 không chỉ đại diện cho tài năng, mà còn là trọng trách của cả một dân tộc.</p>
+                            </div>
+                            <figure>
+                                <img alt="GÁNH NẶNG SỐ 10" class="zoomable" decoding="async" height="1257" loading="lazy" src="assets/captain.webp" width="1886"/>
+                                <figcaption>Messi với chiếc băng thủ quân tuyển Argentina.</figcaption>
+                            </figure>
+                        </article>
+                    </div>
+                    <article class="dream reveal denim editorial-reveal">
+                        <figure><img alt="Messi bước qua cúp vàng" class="frame zoomable" decoding="async" height="498" loading="lazy" src="assets/dream-2014.webp" width="665"/></figure>
+                        <div class="paper">
+                            <h3>GIẤC MƠ CHƯA TRỌN VẸN</h3>
+                            <p>Chiếc cúp vàng World Cup trở thành khát vọng lớn nhất của Messi cùng Argentina. Sau hành trình đầy nỗ lực tại Brazil 2014, anh chỉ còn cách đỉnh cao thế giới một bước chân, nhưng giấc mơ ấy cuối cùng vẫn dang dở trước tuyển Đức, hình ảnh Messi bước qua chiếc cúp vàng với ánh mắt nặng trĩu trở thành một hình ảnh biểu tượng.</p>
+                            <img alt="Lễ trao giải năm 2014" class="dream-inset" decoding="async" height="1017" loading="lazy" src="assets/award-2014.webp" width="1575"/>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="III · Giới hạn của niềm tin" id="ch3">
+                <header class="chapter-hero art-title center-tag composite-art poster-trigger reveal" data-poster-direction="up" style="--bg:url(assets/faith-limit.webp);--reveal-base:url(assets/faith-limit-reveal-base.webp)">
+                    <div aria-hidden="true" class="poster-letter-layer"></div>
+                    <div class="chapter-tag poster-tag">
+                        <span>CHAPTER III</span>
+                        <small>2015 – 2016</small>
+                    </div>
+                    <h2 class="sr-only">GIỚI HẠN CỦA NIỀM TIN</h2>
+                </header>
+                <div class="content blue-paper textured two">
+                    <div class="stack">
+                        <article class="feature reveal editorial-reveal">
+                            <div class="paper">
+                                <h3>MỘT LẦN NỮA LỠ HẸN</h3>
+                                <p>Messi cùng Argentina tiến vào chung kết Copa América 2015 nhưng thất bại trước Chile trên loạt sút luân lưu, một lần nữa lỡ hẹn với chức vô địch.</p>
+                            </div>
+                            <figure>
+                                <img alt="MỘT LẦN NỮA LỠ HẸN" class="zoomable" decoding="async" height="1396" loading="lazy" src="assets/penalty-2015.webp" width="1920"/>
+                                <figcaption>Thất bại trước Chile trên chấm 11m (2015).</figcaption>
+                            </figure>
+                        </article>
+                        <article class="feature reveal editorial-reveal">
+                            <div class="paper">
+                                <h3>NỖI ĐAU LẶP LẠI</h3>
+                                <p>Argentina một lần nữa thất bại trước Chile trên chấm luân lưu ở chung kết Copa América 2016. Hai lần liên tiếp lỡ hẹn với chức vô địch khiến Messi rơi vào thất vọng và tuyên bố giã từ đội tuyển.</p>
+                            </div>
+                            <figure>
+                                <img alt="NỖI ĐAU LẶP LẠI" class="zoomable" decoding="async" height="422" loading="lazy" src="assets/penalty-2016.webp" width="759"/>
+                                <figcaption>Messi đá hỏng quả 11m quyết định.</figcaption>
+                            </figure>
+                        </article>
+                    </div>
+                    <article class="return denim reveal editorial-reveal">
+                        <div class="two photos">
+                            <img alt="Nỗi thất vọng" class="zoomable" decoding="async" height="1034" loading="lazy" src="assets/crying.webp" width="1380"/>
+                            <img alt="Người hâm mộ kêu gọi Messi trở lại" class="zoomable" decoding="async" height="1280" loading="lazy" src="assets/fans.webp" width="1920"/>
+                        </div>
+                        <div class="paper">
+                            <h3>LỜI CHIA TAY VÀ SỰ TRỞ LẠI</h3>
+                            <p>Sau thất bại trước Chile tại chung kết Copa América 2016, Messi chìm trong nỗi thất vọng và bất ngờ tuyên bố giã từ đội tuyển quốc gia. Đó là khoảnh khắc khiến hàng triệu người hâm mộ Argentina tiếc nuối, bởi họ hiểu rằng hành trình của anh vẫn còn dang dở. Trước làn sóng kêu gọi từ người hâm mộ, đồng đội và cả đất nước Argentina, Messi đã suy nghĩ lại và quyết định trở về vào tháng 8/2016. Anh một lần nữa khoác lên mình chiếc áo số 10, tiếp tục chiến đấu vì màu cờ sắc áo và giấc mơ vô địch cùng quê hương.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="IV · Vẫn giữ niềm tin" id="ch4">
+                <header class="chapter-hero art-title composite-art poster-trigger reveal" data-poster-direction="diagonal" style="--bg:url(assets/keep-faith.webp);--reveal-base:url(assets/keep-faith-reveal-base.webp)">
+                    <div aria-hidden="true" class="poster-letter-layer"></div>
+                    <div class="chapter-tag poster-tag">
+                        <span>CHAPTER IV</span>
+                        <small>2017 – 2019</small>
+                    </div>
+                    <h2 class="sr-only">VẪN GIỮ NIỀM TIN</h2>
+                </header>
+                <aside class="quote">
+                    <p class="reveal">“Có những thất bại không khiến một người dừng bước, mà chỉ khiến khát vọng trở nên mãnh liệt hơn.”</p>
+                </aside>
+                <div class="zigzag textured">
+                    <article class="feature blue-feature reveal editorial-reveal">
+                        <div class="paper">
+                            <h3>CƠ HỘI ĐƯỢC TÁI SINH (2017)</h3>
+                            <p>Trong trận đấu quyết định với Ecuador tại vòng loại World Cup 2018, Messi lập hat-trick giúp Argentina giành chiến thắng 3–1 và chính thức giành vé đến Nga. Một lần nữa, anh trở thành người đưa đội tuyển vượt qua thời khắc khó khăn nhất.</p>
+                        </div>
+                        <figure>
+                            <img alt="CƠ HỘI ĐƯỢC TÁI SINH (2017)" class="zoomable" decoding="async" height="1080" loading="lazy" src="assets/ecuador.webp" width="1920"/>
+                            <figcaption></figcaption>
+                        </figure>
+                    </article>
+                    <article class="feature blue-feature reverse reveal editorial-reveal">
+                        <div class="paper">
+                            <h3>GIẤC MƠ DANG DỞ TẠI NƯỚC NGA (2018)</h3>
+                            <p>Tại World Cup 2018, Argentina trải qua hành trình đầy biến động và dừng bước trước Pháp ở vòng 1/8. Dù Messi đã nỗ lực đưa đội tuyển tiến sâu, giấc mơ chinh phục chiếc cúp vàng một lần nữa khép lại trong tiếc nuối.</p>
+                        </div>
+                        <figure>
+                            <img alt="GIẤC MƠ DANG DỞ TẠI NƯỚC NGA (2018)" class="zoomable" decoding="async" height="1280" loading="lazy" src="assets/russia.webp" width="1920"/>
+                            <figcaption></figcaption>
+                        </figure>
+                    </article>
+                    <article class="feature blue-feature reveal editorial-reveal">
+                        <div class="paper">
+                            <h3>THÊM MỘT LẦN LỠ HẸN (2019)</h3>
+                            <p>Copa América 2019 tiếp tục để lại nỗi thất vọng khi Argentina thất bại trước Brazil ở bán kết. Dù giành vị trí thứ ba chung cuộc, Messi vẫn chưa thể chạm đến danh hiệu lớn cùng đội tuyển quốc gia.</p>
+                        </div>
+                        <figure>
+                            <img alt="THÊM MỘT LẦN LỠ HẸN (2019)" class="zoomable" decoding="async" height="867" loading="lazy" src="assets/copa2019.webp" width="1541"/>
+                            <figcaption></figcaption>
+                        </figure>
+                    </article>
+                </div>
+                <aside class="quote">
+                    <p class="reveal">“Dẫu nhiều lần lỡ hẹn với vinh quang, Messi vẫn chưa từ bỏ. Hành trình cùng Argentina vẫn còn một chương huy hoàng phía trước.”</p>
+                </aside>
+            </section>
+
+            <section class="chapter" data-label="V · Bước ngoặt lịch sử" id="ch5">
+                <header class="chapter-hero art-title composite-art poster-trigger reveal" data-poster-direction="right" style="--bg:url(assets/copa2021.webp);--reveal-base:url(assets/copa2021-reveal-base.webp)">
+                    <div aria-hidden="true" class="poster-letter-layer"></div>
+                    <div class="chapter-tag poster-tag">
+                        <span>CHAPTER V</span>
+                    </div>
+                    <h2 class="sr-only">BƯỚC NGOẶT LỊCH SỬ</h2>
+                </header>
+                <div class="content blue-denim textured">
+                    <article class="big-story reveal editorial-reveal">
+                        <img alt="Chiếc cúp Copa América 2021" class="frame zoomable" decoding="async" height="512" loading="lazy" src="assets/kiss-copa.webp" width="512"/>
+                        <p>“Sau nhiều năm chờ đợi và những lần lỡ hẹn đầy tiếc nuối, Messi cùng Argentina bước vào Copa América 2021 với khát vọng chinh phục đỉnh cao Nam Mỹ. Dưới sự dẫn dắt của người đội trưởng số 10, Argentina từng bước vượt qua các đối thủ để tiến đến trận chung kết với Brazil tại Maracanã. Bàn thắng duy nhất của Ángel Di María mang về chiến thắng 1–0, chấm dứt 28 năm khát danh hiệu lớn của đội tuyển. Trong khoảnh khắc ấy, Messi cuối cùng cũng nâng cao chiếc cúp vô địch đầu tiên cùng đội tuyển quốc gia, khép lại những năm tháng chờ đợi bằng niềm hạnh phúc vỡ òa.”</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="Sự trưởng thành của một tập thể" id="team">
+                <h2 class="torn-strip reveal">SỰ TRƯỞNG THÀNH CỦA MỘT TẬP THỂ</h2>
+                <div class="content blue-denim textured team-grid">
+                    <div class="stack">
+                        <article class="feature team-feature reveal editorial-reveal">
+                            <div class="paper">
+                                <h3>MỘT TẬP THỂ GẮN KẾT</h3>
+                                <p>Sau chức vô địch Copa América 2021, Argentina dần hình thành một tập thể gắn kết và giàu sức sống. Bên cạnh Messi, những nhân tố mới như Emiliano Martínez, Rodrigo De Paul, Lautaro Martínez và Cristian Romero ngày càng khẳng định vai trò, mang đến nguồn năng lượng và sự chắc chắn cho đội bóng. Dưới sự dẫn dắt của Lionel Scaloni, mỗi cầu thủ đều tìm được vị trí và tiếng nói riêng, tạo nên một tập thể biết hỗ trợ, chiến đấu và cùng chia sẻ trách nhiệm. Messi giờ đây không còn đơn độc trên hành trình chinh phục vinh quang.</p>
+                            </div>
+                            <figure>
+                                <img alt="MỘT TẬP THỂ GẮN KẾT" class="zoomable" decoding="async" height="1300" loading="lazy" src="assets/team.webp" width="1920"/>
+                                <figcaption></figcaption>
+                            </figure>
+                        </article>
+                        <article class="feature team-feature reveal editorial-reveal">
+                            <div class="paper">
+                                <h3>CHỨC VÔ ĐỊCH FINALISSIMA 2022</h3>
+                                <p>Ngày 1/6/2022, Argentina đối đầu Italia trong trận Finalissima tại Wembley, cuộc so tài giữa hai nhà vô địch Nam Mỹ và châu Âu. Với màn trình diễn áp đảo, Argentina giành chiến thắng 3–0 nhờ các bàn thắng của Lautaro Martínez, Ángel Di María và Paulo Dybala. Messi tiếp tục tỏa sáng với hai pha kiến tạo, góp phần giúp đội tuyển nối dài chuỗi trận bất bại và khẳng định sức mạnh của một tập thể đang ở độ chín. Chiếc cúp Finalissima trở thành lời khẳng định đầy thuyết phục trước thềm World Cup 2022.</p>
+                            </div>
+                            <figure>
+                                <img alt="CHỨC VÔ ĐỊCH FINALISSIMA 2022" class="zoomable" decoding="async" height="675" loading="lazy" src="assets/finalissima.webp" width="1200"/>
+                                <figcaption></figcaption>
+                            </figure>
+                        </article>
+                    </div>
+                    <img alt="Messi nâng cúp Finalissima" class="frame trophy-photo reveal zoomable" decoding="async" height="1306" loading="lazy" src="assets/finalissima-trophy.webp" width="750"/>
+                </div>
+                <aside class="quote">
+                    <p class="reveal">“Phía trước là FIFA WORLD CUP 2022 trên đất QATAR”</p>
+                </aside>
+            </section>
+
+            <section class="chapter" data-label="VI · Chạm đến đỉnh cao" id="ch6">
+                <header class="chapter-hero art-title composite-art poster-trigger reveal" data-poster-direction="center" style="--bg:url(assets/worldcup.webp);--reveal-base:url(assets/worldcup-reveal-base.webp)">
+                    <div aria-hidden="true" class="poster-letter-layer"></div>
+                    <div class="chapter-tag poster-tag">
+                        <span>CHAPTER VI</span>
+                        <small>WC2022</small>
+                    </div>
+                    <h2 class="sr-only">CHẠM ĐẾN ĐỈNH CAO</h2>
+                </header>
+                <div class="stadium-quote">
+                    <div class="reveal editorial-reveal" style="--bg:url(assets/stadium-messi.webp)">
+                        <p>“Đây không chỉ là một kỳ World Cup. Đây có thể là cơ hội cuối cùng để Messi chạm tay vào danh hiệu lớn nhất mà anh vẫn còn thiếu.”</p>
+                    </div>
+                </div>
+                <div class="content blue-denim textured matches">
+                    <div class="match-grid">
+                        <article class="match-card reveal editorial-reveal">
+                            <div class="match-images">
+                                <img alt="Argentina 1–2 Saudi Arabia" class="frame zoomable" decoding="async" height="480" loading="lazy" src="assets/saudi.webp" width="640"/>
+                            </div>
+                            <h3>CÚ SỐC MỞ MÀN</h3>
+                            <p>Trận thua bất ngờ 1–2 trước Saudi Arabia ngay ngày ra quân khiến Argentina đối mặt với nguy cơ bị loại. Khởi đầu đầy khó khăn ấy buộc Messi và các đồng đội phải đứng dậy, chiến đấu cho cơ hội đi tiếp.</p>
+                        </article>
+                        <article class="match-card reveal editorial-reveal">
+                            <div class="match-images">
+                                <img alt="Argentina 2–0 Mexico" class="frame zoomable" decoding="async" height="720" loading="lazy" src="assets/mexico.webp" width="1280"/>
+                                <img alt="Ba Lan 0–2 Argentina" class="frame zoomable" decoding="async" height="720" loading="lazy" src="assets/poland.webp" width="1280"/>
+                            </div>
+                            <h3>BẢN LĨNH CỦA NHÀ VÔ ĐỊCH</h3>
+                            <p>Sau thất bại trước Saudi Arabia, Argentina nhanh chóng lấy lại phong độ với chiến thắng 2–0 trước Mexico, trong đó Messi ghi bàn mở tỷ số và kiến tạo cho Enzo Fernández lập công. Tiếp đó, đội tuyển tiếp tục đánh bại Ba Lan với tỷ số 2–0. Hai chiến thắng liên tiếp giúp Messi cùng các đồng đội vượt qua áp lực, giành ngôi đầu bảng C và tiến vào vòng 16 đội.</p>
+                        </article>
+                    </div>
+                    <article class="match-card reveal editorial-reveal">
+                        <div class="match-images">
+                            <img alt="Argentina 2–1 Australia" class="frame zoomable" decoding="async" height="720" loading="lazy" src="assets/australia.webp" width="1280"/>
+                            <img alt="Hà Lan 2–2 Argentina, luân lưu 3–4" class="frame zoomable" decoding="async" height="720" loading="lazy" src="assets/netherlands.webp" width="1280"/>
+                            <img alt="Argentina 3–0 Croatia" class="frame zoomable" decoding="async" height="720" loading="lazy" src="assets/croatia.webp" width="1280"/>
+                        </div>
+                        <h3>NHỮNG TRẬN CHIẾN SINH TỬ</h3>
+                        <p>Sau chiến thắng trước Australia ở vòng 16 đội, Argentina tiếp tục bước vào trận tứ kết đầy căng thẳng với Hà Lan. Trong cuộc đối đầu kịch tính kéo dài đến loạt sút luân lưu, Messi ghi bàn và góp công lớn giúp đội tuyển giành vé vào bán kết. Tại đây, Argentina thể hiện sức mạnh vượt trội khi đánh bại Croatia 3–0, trong đó Messi ghi bàn và kiến tạo cho Julián Álvarez. Qua từng trận đấu, Messi không chỉ tỏa sáng bằng tài năng mà còn thể hiện bản lĩnh của người đội trưởng, trở thành điểm tựa tinh thần đưa Argentina tiến gần hơn đến giấc mơ vô địch.</p>
+                    </article>
+                </div>
+                <h2 class="torn-strip reveal">“ĐÊM LUSAIL HUYỀN ẢO”</h2>
+                <div class="lusail content textured prelude">
+                    <article class="lusail-intro reveal editorial-reveal">
+                        <div class="lusail-kicker"><span>18.12.2022</span><span>QATAR · LUSAIL</span></div>
+                        <h3>Trước giờ bóng lăn</h3>
+                        <img alt="Trước giờ bóng lăn tại Lusail" class="frame zoomable" decoding="async" height="683" loading="lazy" src="assets/lusail.webp" width="1024"/>
+                        <p>Trước giờ bóng lăn tại Lusail, Messi cùng các đồng đội bước vào trận chung kết với khát vọng chạm tay đến chiếc cúp vàng sau bao năm chờ đợi. Argentina mang theo niềm tin của hàng triệu người hâm mộ, trong khi Messi hiểu rằng đây có thể là cơ hội cuối cùng để hoàn tất giấc mơ World Cup. Trước mắt họ là 90 phút, có thể hơn, để viết nên trang sử vĩ đại nhất.</p>
+                    </article>
+                    <aside aria-label="Trận chung kết" class="prelude-side reveal editorial-reveal">
+                        <div class="prelude-top"><span>FIFA WORLD CUP</span><span>FINAL / 2022</span></div>
+                        <div class="prelude-big">90<span>+</span></div>
+                        <p>90 phút, có thể hơn.<br/>Để viết nên trang sử vĩ đại nhất.</p>
+                        <div class="prelude-teams">
+                            <span>🇦🇷 ARGENTINA</span>
+                            <span>VS</span>
+                            <span>FRANCE 🇫🇷</span>
+                        </div>
+                        <a class="prelude-link" href="#lusail-film">Bước vào trận đấu <span aria-hidden="true">↓</span></a>
+                    </aside>
+                </div>
+                <div aria-label="Diễn biến chung kết World Cup 2022" class="film" id="lusail-film">
+                    <div class="film-heading">
+                        <span>18 / 12 / 2022 — LUSAIL STADIUM</span>
+                        <h2>120 phút<br/><em>định mệnh.</em></h2>
+                        <p>Cuộn để sống lại từng khoảnh khắc của trận chung kết.</p>
+                    </div>
+                    <div class="film-track">
+                        <div aria-label="Khung trình chiếu trận đấu" class="film-stage" data-mood="arg">
+                            <div class="film-stage-inner">
+                                <div class="film-visual">
+                                    <img alt="" class="film-photo is-active" data-index="0" decoding="async" height="1280" src="assets/goal23.webp" width="1920"/>
+                                    <img alt="" class="film-photo" data-index="1" decoding="async" height="683" loading="lazy" src="assets/goal36.webp" width="1024"/>
+                                    <img alt="" class="film-photo" data-index="2" decoding="async" height="1138" loading="lazy" src="assets/goal80.webp" width="1920"/>
+                                    <img alt="" class="film-photo" data-index="3" decoding="async" height="683" loading="lazy" src="assets/goal81.webp" width="1024"/>
+                                    <img alt="" class="film-photo" data-index="4" decoding="async" height="1254" loading="lazy" src="assets/goal108.webp" width="1920"/>
+                                    <img alt="" class="film-photo" data-index="5" decoding="async" height="1280" loading="lazy" src="assets/goal118.webp" width="1920"/>
+                                    <img alt="" class="film-photo" data-index="6" decoding="async" height="720" loading="lazy" src="assets/penalties.webp" width="1080"/>
+                                    <div class="film-shade"></div>
+                                    <div class="film-grain"></div>
+                                    <div aria-hidden="true" class="film-confetti"></div>
+                                    <div class="film-top">
+                                        <span>WORLD CUP FINAL</span>
+                                        <span id="film-counter">01 / 07</span>
+                                    </div>
+                                    <span class="film-minute" id="film-minute">23′</span>
+                                    <div class="film-caption"><span id="film-phase">LỜI MỞ ĐẦU</span><strong id="film-detail">Messi mở tỷ số trên chấm phạt đền.</strong></div>
+                                </div>
+                                <div class="film-scoreboard">
+                                    <span>🇦🇷 <b>ARG</b></span>
+                                    <div><strong id="film-score">1 : 0</strong><small hidden="" id="film-pen">LUÂN LƯU 4 : 2</small></div>
+                                    <span><b>FRA</b> 🇫🇷</span>
+                                </div>
+                                <div aria-label="Chọn cột mốc" class="film-timeline">
+                                    <button aria-label="Đến 23′: Messi mở tỷ số (1–0)" class="film-tick" data-index="0" type="button">23′</button>
+                                    <button aria-label="Đến 36′: Di María nhân đôi cách biệt (2–0)" class="film-tick" data-index="1" type="button">36′</button>
+                                    <button aria-label="Đến 80′: Mbappé rút ngắn tỉ số (2–1)" class="film-tick" data-index="2" type="button">80′</button>
+                                    <button aria-label="Đến 81′: Mbappé volley gỡ hòa (2–2)" class="film-tick" data-index="3" type="button">81′</button>
+                                    <button aria-label="Đến 108′: Messi đưa Argentina vượt lên (3–2)" class="film-tick" data-index="4" type="button">108′</button>
+                                    <button aria-label="Đến 118′: Mbappé hoàn tất hat-trick (3–3)" class="film-tick" data-index="5" type="button">118′</button>
+                                    <button aria-label="Đến PEN: Argentina đăng quang (4–2)" class="film-tick" data-index="6" type="button">PEN</button>
+                                </div>
+                                <div class="film-controls">
+                                    <button id="film-prev" type="button">← Trước</button>
+                                    <span>CUỘN ĐỂ TIẾP TỤC</span>
+                                    <button id="film-next" type="button">Tiếp →</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="film-steps">
+                            <article class="film-step" data-detail="Messi mở tỷ số trên chấm phạt đền." data-index="0" data-minute="23′" data-mood="arg" data-score="1 : 0" data-title="Lời mở đầu" id="film-0">
+                                <div class="film-step-card">
+                                    <span class="film-index">01 / 07</span>
+                                    <span class="film-step-minute">23′</span>
+                                    <img alt="Messi mở tỷ số (1–0)" class="film-static-photo" decoding="async" height="1280" loading="lazy" src="assets/goal23.webp" width="1920"/>
+                                    <h3>Lời mở đầu</h3>
+                                    <p>Messi mở tỷ số trên chấm phạt đền.</p>
+                                    <strong class="film-step-score">1 : 0</strong>
+                                </div>
+                            </article>
+                            <article class="film-step" data-detail="Di María nhân đôi cách biệt cho Argentina." data-index="1" data-minute="36′" data-mood="arg" data-score="2 : 0" data-title="Nhân đôi hy vọng" id="film-1">
+                                <div class="film-step-card">
+                                    <span class="film-index">02 / 07</span>
+                                    <span class="film-step-minute">36′</span>
+                                    <img alt="Di María nhân đôi cách biệt (2–0)" class="film-static-photo" decoding="async" height="683" loading="lazy" src="assets/goal36.webp" width="1024"/>
+                                    <h3>Nhân đôi hy vọng</h3>
+                                    <p>Di María nhân đôi cách biệt cho Argentina.</p>
+                                    <strong class="film-step-score">2 : 0</strong>
+                                </div>
+                            </article>
+                            <article class="film-step" data-detail="Mbappé rút ngắn tỷ số." data-index="2" data-minute="80′" data-mood="fra" data-score="2 : 1" data-title="Sóng gió trở lại" id="film-2">
+                                <div class="film-step-card">
+                                    <span class="film-index">03 / 07</span>
+                                    <span class="film-step-minute">80′</span>
+                                    <img alt="Mbappé rút ngắn tỉ số (2–1)" class="film-static-photo" decoding="async" height="1138" loading="lazy" src="assets/goal80.webp" width="1920"/>
+                                    <h3>Sóng gió trở lại</h3>
+                                    <p>Mbappé rút ngắn tỷ số.</p>
+                                    <strong class="film-step-score">2 : 1</strong>
+                                </div>
+                            </article>
+                            <article class="film-step" data-detail="Mbappé volley gỡ hòa." data-index="3" data-minute="81′" data-mood="fra" data-score="2 : 2" data-title="Cân bằng mong manh" id="film-3">
+                                <div class="film-step-card">
+                                    <span class="film-index">04 / 07</span>
+                                    <span class="film-step-minute">81′</span>
+                                    <img alt="Mbappé volley gỡ hòa (2–2)" class="film-static-photo" decoding="async" height="683" loading="lazy" src="assets/goal81.webp" width="1024"/>
+                                    <h3>Cân bằng mong manh</h3>
+                                    <p>Mbappé volley gỡ hòa.</p>
+                                    <strong class="film-step-score">2 : 2</strong>
+                                </div>
+                            </article>
+                            <article class="film-step" data-detail="Messi đưa Argentina vượt lên trong hiệp phụ." data-index="4" data-minute="108′" data-mood="arg" data-score="3 : 2" data-title="Một lần nữa vượt lên" id="film-4">
+                                <div class="film-step-card">
+                                    <span class="film-index">05 / 07</span>
+                                    <span class="film-step-minute">108′</span>
+                                    <img alt="Messi đưa Argentina vượt lên (3–2)" class="film-static-photo" decoding="async" height="1254" loading="lazy" src="assets/goal108.webp" width="1920"/>
+                                    <h3>Một lần nữa vượt lên</h3>
+                                    <p>Messi đưa Argentina vượt lên trong hiệp phụ.</p>
+                                    <strong class="film-step-score">3 : 2</strong>
+                                </div>
+                            </article>
+                            <article class="film-step" data-detail="Mbappé hoàn tất hat-trick." data-index="5" data-minute="118′" data-mood="fra" data-score="3 : 3" data-title="Chưa thể kết thúc" id="film-5">
+                                <div class="film-step-card">
+                                    <span class="film-index">06 / 07</span>
+                                    <span class="film-step-minute">118′</span>
+                                    <img alt="Mbappé hoàn tất hat-trick (3–3)" class="film-static-photo" decoding="async" height="1280" loading="lazy" src="assets/goal118.webp" width="1920"/>
+                                    <h3>Chưa thể kết thúc</h3>
+                                    <p>Mbappé hoàn tất hat-trick.</p>
+                                    <strong class="film-step-score">3 : 3</strong>
+                                </div>
+                            </article>
+                            <article class="film-step" data-detail="Argentina đăng quang sau loạt sút luân lưu 4–2." data-index="6" data-minute="PEN" data-mood="gold" data-score="3 : 3" data-title="Khoảnh khắc đăng quang" id="film-6">
+                                <div class="film-step-card">
+                                    <span class="film-index">07 / 07</span>
+                                    <span class="film-step-minute">PEN</span>
+                                    <img alt="Argentina đăng quang (4–2)" class="film-static-photo" decoding="async" height="720" loading="lazy" src="assets/penalties.webp" width="1080"/>
+                                    <h3>Khoảnh khắc đăng quang</h3>
+                                    <p>Argentina đăng quang sau loạt sút luân lưu 4–2.</p>
+                                    <strong class="film-step-score">3 : 3 · PEN 4 : 2</strong>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="film-end"><span>ARGENTINA · CAMPEONES DEL MUNDO</span><a href="#lusail-film">↺ Xem lại từ đầu</a></div>
+                </div>
+                <article class="gold-story textured">
+                    <p class="reveal editorial-reveal">Sau tất cả những vinh quang và cay đắng, Messi cuối cùng đã chạm đến đỉnh cao mà anh luôn theo đuổi. Chiếc cúp vàng World Cup không chỉ là danh hiệu cao quý nhất, mà còn là minh chứng cho tài năng, nghị lực và sự bền bỉ của một huyền thoại. Từ cậu bé mang giấc mơ Argentina đến người đội trưởng nâng cao chiếc cúp thế giới, Messi đã viết nên một hành trình vĩ đại, khẳng định vị thế bất tử trong lịch sử bóng đá.</p>
+                    <img alt="Messi hôn cúp vàng" class="frame reveal zoomable" decoding="async" height="1055" loading="lazy" src="assets/gold-kiss.webp" width="1080"/>
+                </article>
+            </section>
+
+            <section class="chapter" data-label="VII · Di sản được củng cố" id="ch7">
+                <div class="banner copa-bg textured">
+                    <div class="chapter-tag reveal poster-tag poster-type">
+                        <span>CHAPTER VII</span>
+                        <small>Copa América 2024</small>
+                    </div>
+                    <div class="banner-grid">
+                        <h2 aria-label="DI SẢN ĐƯỢC CỦNG CỐ" class="reveal poster-type"><span aria-hidden="true" class="poster-line">DI SẢN</span><span aria-hidden="true" class="poster-line">ĐƯỢC</span><span aria-hidden="true" class="poster-line">CỦNG</span><span aria-hidden="true" class="poster-line">CỐ</span></h2>
+                        <img alt="Argentina vô địch Copa América 2024" class="frame zoomable reveal poster-photo" decoding="async" height="818" loading="lazy" src="assets/copa2024.webp" width="1170"/>
+                    </div>
+                </div>
+                <div class="copa-story textured">
+                    <img alt="Cúp Copa América" class="frame reveal zoomable" decoding="async" height="642" loading="lazy" src="assets/copa-single.webp" width="960"/>
+                    <p class="reveal editorial-reveal">Tại Copa América 2024, Messi cùng Argentina một lần nữa bước lên đỉnh cao Nam Mỹ sau chiến thắng 1–0 trước Colombia trong trận chung kết. Dù phải rời sân vì chấn thương và không thể cùng đồng đội chiến đấu đến phút cuối, anh vẫn chứng kiến Argentina bảo vệ thành công ngôi vương. Chức vô địch thứ hai liên tiếp tại Copa América không chỉ nối dài bộ sưu tập danh hiệu của Messi, mà còn khẳng định vị thế của anh như một biểu tượng vĩ đại trong lịch sử bóng đá Argentina.</p>
+                    <img alt="Hai chiếc cúp Copa América" class="frame reveal zoomable" decoding="async" height="1049" loading="lazy" src="assets/copa-double.webp" width="1080"/>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="VIII · Chương cuối" id="ch8">
+                <div class="banner wc26-blue textured">
+                    <div class="chapter-tag reveal poster-tag poster-type">
+                        <span>THE FINAL CHAPTER</span>
+                        <small>FIFA WORLD CUP 2026</small>
+                    </div>
+                    <div class="banner-grid final-grid">
+                        <img alt="Messi sau trận chung kết với Tây Ban Nha" class="frame zoomable reveal poster-photo" decoding="async" height="1024" loading="lazy" src="assets/wc26-team.webp" width="1536"/>
+                        <h2 aria-label="CHƯƠNG CUỐI CỦA MỘT HUYỀN THOẠI" class="reveal poster-type"><span aria-hidden="true" class="poster-line">CHƯƠNG CUỐI</span><span aria-hidden="true" class="poster-line">CỦA MỘT</span><span aria-hidden="true" class="poster-line">HUYỀN THOẠI</span></h2>
+                    </div>
+                </div>
+                <div class="content wc26-red textured">
+                    <div class="three final-cards">
+                        <article class="photo-card reveal editorial-reveal">
+                            <img alt="VŨ ĐIỆU CUỐI CÙNG" class="zoomable frame" decoding="async" height="683" loading="lazy" src="assets/last-dance.webp" width="1024"/>
+                            <h3>VŨ ĐIỆU CUỐI CÙNG</h3>
+                            <p>Ở tuổi 39, Messi bước vào kỳ World Cup có thể là cuối cùng trong sự nghiệp. Không còn áp lực chinh phục danh hiệu, anh trở lại để tận hưởng những khoảnh khắc cuối cùng cùng Argentina.</p>
+                        </article>
+                        <article class="photo-card reveal editorial-reveal">
+                            <img alt="ĐẲNG CẤP VƯỢT THỜI GIAN" class="zoomable frame" decoding="async" height="683" loading="lazy" src="assets/timeless.webp" width="1024"/>
+                            <h3>ĐẲNG CẤP VƯỢT THỜI GIAN</h3>
+                            <p>Dù không còn tốc độ của tuổi trẻ, Messi vẫn tạo nên khác biệt bằng kỹ thuật, nhãn quan và kinh nghiệm. Anh tiếp tục tỏa sáng, vượt qua mọi giới hạn của thời gian.</p>
+                        </article>
+                        <article class="photo-card reveal editorial-reveal">
+                            <img alt="TRẬN CHUNG KẾT CUỐI CÙNG" class="zoomable frame" decoding="async" height="658" loading="lazy" src="assets/last-final.webp" width="1024"/>
+                            <h3>TRẬN CHUNG KẾT CUỐI CÙNG</h3>
+                            <p>Argentina tiến vào chung kết đối đầu Tây Ban Nha. Nhưng sau 120 phút, thất bại 0–1 khép lại giấc mơ vô địch. Messi một lần nữa đứng trước chiếc cúp vàng, trong một hoàn cảnh hoàn toàn khác năm 2014.</p>
+                        </article>
+                    </div>
+                    <article class="immortal reveal editorial-reveal">
+                        <img alt="Messi ngoái nhìn chiếc cúp vàng" class="frame zoomable" decoding="async" height="788" loading="lazy" src="assets/immortal.webp" width="1400"/>
+                        <div>
+                            <h3>HUYỀN THOẠI BẤT TỬ</h3>
+                            <p>Trên cổ Messi là tấm huy chương bạc, gợi nhắc trận chung kết năm 2014. Nhưng lần này, đó không còn là biểu tượng của giấc mơ dang dở, bởi anh đã từng chạm tay vào chiếc cúp vàng World Cup năm 2022. Thất bại trước Tây Ban Nha không thể làm lu mờ những gì Messi đã đạt được. Anh không cần thêm danh hiệu để chứng minh sự vĩ đại, bởi hành trình từ cậu bé mang giấc mơ Argentina đến nhà vô địch thế giới đã đủ để khắc tên mình vào lịch sử bóng đá.</p>
+                        </div>
+                    </article>
+                </div>
+                <aside class="quote">
+                    <p class="reveal">“Vinh quang không chỉ nằm ở đích đến, mà còn trong hành trình ta đã kiên trì theo đuổi. Một giấc mơ có thể khép lại, nhưng tinh thần chinh phục sẽ còn mãi.”</p>
+                </aside>
+            </section>
+
+            <section class="chapter" data-label="The Last Tango" id="tango">
+                <div class="closing-card grass-dark textured">
+                    <article class="paper ending reveal editorial-reveal">
+                        <figure>
+                            <img alt="Số 10 — The Last Tango" class="zoomable" decoding="async" height="1308" loading="lazy" src="assets/last-tango.webp" width="736"/>
+                            <figcaption>The Last Tango</figcaption>
+                        </figure>
+                        <div>
+                            <h2>LỜI CHIA TAY VỚI LA ALBICELESTE</h2>
+                            <h3 class="date">7 THÁNG 10 NĂM 2026<br/>ESTADIO MONUMENTAL. BUENOS AIRES.</h3>
+                            <p>Hơn 85.000 khán giả cùng hướng về Lionel Messi trong trận đấu cuối cùng của anh với Argentina. Đối thủ là Benin, nhưng kết quả không còn là điều quan trọng nhất. Tất cả đều chờ đợi lời chia tay một huyền thoại.</p>
+                            <p>21 năm trước, Messi ra mắt đội tuyển bằng một tấm thẻ đỏ đáng tiếc. Giờ đây, anh trở lại với tư cách người đội trưởng đã đưa Argentina lên đỉnh cao thế giới, hoàn thành giấc mơ suốt sự nghiệp.</p>
+                            <p>Trên sân, Messi vẫn thi đấu đầy tập trung. Anh kiến tạo, ghi bàn trên chấm phạt đền, góp phần vào chiến thắng 3–0. Nhưng khi tiếng còi mãn cuộc vang lên, mọi ánh mắt đều hướng về số 10.</p>
+                            <p>Giữa tiếng hò reo, Messi lặng lẽ nhìn khán đài, đồng đội và màu áo đã gắn bó hơn hai thập kỷ. Những giọt nước mắt rơi xuống, khép lại hành trình quốc tế đầy vinh quang và cảm xúc.</p>
+                            <p>Một hành trình khép lại, nhưng di sản vẫn còn mãi. Messi đã biến tình yêu dành cho quê hương thành một câu chuyện vượt xa giới hạn của bóng đá.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="Di sản số 10" id="legacy">
+                <div class="closing-card black-paper textured">
+                    <article class="paper legacy reveal editorial-reveal">
+                        <div>
+                            <h2>DI SẢN SỐ 10</h2>
+                            <p>Trong màu áo Argentina, Lionel Messi đã chinh phục gần như mọi danh hiệu lớn mà một cầu thủ có thể mơ ước. Từ chức vô địch U20 World Cup năm 2005, huy chương vàng Olympic Bắc Kinh 2008 đến Copa América 2021, Finalissima 2022, World Cup 2022 và Copa América 2024, mỗi chiếc cúp đều đánh dấu một cột mốc đáng nhớ trong sự nghiệp quốc tế. Đặc biệt, chức vô địch World Cup tại Qatar đã giúp Messi hoàn thành giấc mơ lớn nhất sau nhiều năm chờ đợi. Những danh hiệu ấy không chỉ làm nên bảng thành tích đồ sộ, mà còn đánh dấu hành trình đưa Argentina trở lại đỉnh cao bóng đá thế giới.</p>
+                        </div>
+                        <img alt="Bộ sưu tập danh hiệu quốc tế" class="frame zoomable" decoding="async" height="1136" loading="lazy" src="assets/legacy.webp" width="912"/>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chapter" data-label="Lời kết" id="closing">
+                <div class="closing" style="--bg:url(assets/closing.webp)">
+                    <p class="sr-only">¡Gracias para siempre, Leo!</p>
+                    <div aria-hidden="true" class="credit-mask"></div>
+                    <aside aria-label="Thông tin sản xuất" class="credit-anchor">
+                        <div class="credits">
+                            <span class="credit-kicker">E MAGAZINE / THE END</span>
+                            <dl>
+                                <div>
+                                    <dt>Chỉ đạo sản xuất</dt>
+                                    <dd>Nguyễn Tuấn Trọng</dd>
+                                </div>
+                                <div>
+                                    <dt>Tổ chức sản xuất</dt>
+                                    <dd>Nguyễn Tuấn Trọng</dd>
+                                </div>
+                                <div>
+                                    <dt>Nội dung</dt>
+                                    <dd>Nguyễn Tuấn Trọng</dd>
+                                </div>
+                                <div>
+                                    <dt>Ảnh</dt>
+                                    <dd>Nguyễn Tuấn Trọng</dd>
+                                </div>
+                                <div>
+                                    <dt>Trình bày</dt>
+                                    <dd>Nguyễn Tuấn Trọng</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </aside>
+                    <a class="start backtop" href="#cover">↑ Trở về đầu trang</a>
+                </div>
+            </section>
+        </main>
+        <div aria-hidden="true" class="reading-rail"><i></i></div>
+        <dialog id="lightbox">
+            <button aria-label="Đóng ảnh" id="close-lightbox">×</button>
+            <img alt=""/>
+            <p></p>
+        </dialog>
+    </body>
+</html>
